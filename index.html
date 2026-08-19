@@ -1,0 +1,2061 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="KisanFresh - Fresh vegetables directly from local farmers to your home.">
+
+    <meta name="theme-color" content="#2f6b3f">
+
+    <title>KisanFresh | Fresh From Farm to Your Home</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- =====================================================
+         LOGIN SCREEN
+         ===================================================== -->
+
+    <section class="login-screen" id="loginScreen">
+
+        <div class="login-wrapper">
+
+            <div class="login-brand">
+
+                <div class="login-logo">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+
+                <h1>
+                    KisanFresh
+                </h1>
+
+                <p>
+                    शेतातून थेट तुमच्या घरी
+                </p>
+
+            </div>
+
+
+            <div class="login-card">
+
+                <div class="login-heading">
+
+                    <span class="login-small-text" data-en="Welcome back" data-mr="पुन्हा स्वागत आहे">
+                        Welcome back
+                    </span>
+
+                    <h2 data-en="Login to KisanFresh" data-mr="KisanFresh मध्ये लॉगिन करा">
+                        Login to KisanFresh
+                    </h2>
+
+                    <p data-en="Fresh vegetables are just a login away."
+                        data-mr="ताज्या भाज्या आता तुमच्या एका लॉगिनच्या अंतरावर.">
+                        Fresh vegetables are just a login away.
+                    </p>
+
+                </div>
+
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+
+                        <label for="loginEmail">
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <span data-en="Email Address" data-mr="ईमेल पत्ता">
+                                Email Address
+                            </span>
+
+                        </label>
+
+                        <input type="email" id="loginEmail" placeholder="Enter your email"
+                            data-placeholder-en="Enter your email" data-placeholder-mr="तुमचा ईमेल टाका" required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="loginPassword">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <span data-en="Password" data-mr="पासवर्ड">
+                                Password
+                            </span>
+
+                        </label>
+
+
+                        <div class="password-field">
+
+                            <input type="password" id="loginPassword" placeholder="Enter your password"
+                                data-placeholder-en="Enter your password" data-placeholder-mr="तुमचा पासवर्ड टाका"
+                                required>
+
+                            <button type="button" class="password-toggle" id="passwordToggle"
+                                aria-label="Show password">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="login-options">
+
+                        <label class="remember-me">
+
+                            <input type="checkbox" id="rememberMe">
+
+                            <span data-en="Remember me" data-mr="मला लक्षात ठेवा">
+                                Remember me
+                            </span>
+
+                        </label>
+
+
+                        <button type="button" class="text-button" id="forgotPasswordBtn" data-en="Forgot Password?"
+                            data-mr="पासवर्ड विसरलात?">
+                            Forgot Password?
+                        </button>
+
+                    </div>
+
+
+                    <button type="submit" class="primary-btn login-btn" id="loginBtn">
+
+                        <i class="fa-solid fa-arrow-right-to-bracket"></i>
+
+                        <span data-en="Login" data-mr="लॉगिन">
+                            Login
+                        </span>
+
+                    </button>
+
+                </form>
+
+
+                <div class="demo-login">
+
+                    <span data-en="Demo login" data-mr="डेमो लॉगिन">
+                        Demo login
+                    </span>
+
+                    <strong>
+                        farmer@kisanfresh.in
+                    </strong>
+
+                    <span>/</span>
+
+                    <strong>
+                        123456
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         MAIN WEBSITE
+         ===================================================== -->
+
+    <div class="website-wrapper" id="websiteWrapper">
+
+
+        <!-- =================================================
+             TOP ANNOUNCEMENT
+             ================================================= -->
+
+        <div class="announcement-bar">
+
+            <div class="announcement-inner">
+
+                <span>
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                    <span data-en="Free delivery on orders above ₹499"
+                        data-mr="₹४९९ पेक्षा जास्त ऑर्डरवर मोफत डिलिव्हरी">
+                        Free delivery on orders above ₹499
+                    </span>
+                </span>
+
+
+                <span class="announcement-divider">
+                    •
+                </span>
+
+
+                <span>
+
+                    <i class="fa-solid fa-seedling"></i>
+
+                    <span data-en="Fresh from local farms" data-mr="स्थानिक शेतकऱ्यांकडून ताज्या भाज्या">
+                        Fresh from local farms
+                    </span>
+
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             HEADER
+             ================================================= -->
+
+        <header class="main-header">
+
+            <div class="header-container">
+
+
+                <!-- Mobile Menu -->
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+
+                <!-- Logo -->
+
+                <a href="#home" class="brand">
+
+                    <div class="brand-icon">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+
+                    <div class="brand-text">
+
+                        <strong>
+                            KisanFresh
+                        </strong>
+
+                        <small data-en="Farm to Home" data-mr="शेतातून घरापर्यंत">
+                            Farm to Home
+                        </small>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Navigation -->
+
+                <nav class="main-nav" id="mainNav">
+
+                    <a href="#home" class="nav-link active" data-en="Home" data-mr="होम">
+                        Home
+                    </a>
+
+                    <a href="#shop" class="nav-link" data-en="Shop" data-mr="खरेदी">
+                        Shop
+                    </a>
+
+                    <a href="#categories" class="nav-link" data-en="Categories" data-mr="श्रेणी">
+                        Categories
+                    </a>
+
+                    <a href="#about" class="nav-link" data-en="About Us" data-mr="आमच्याबद्दल">
+                        About Us
+                    </a>
+
+                    <a href="#contact" class="nav-link" data-en="Contact" data-mr="संपर्क">
+                        Contact
+                    </a>
+
+                </nav>
+
+
+                <!-- Header Actions -->
+
+                <div class="header-actions">
+
+
+                    <!-- Language -->
+
+                    <div class="language-switcher">
+
+                        <button class="language-btn" id="languageBtn">
+
+                            <i class="fa-solid fa-language"></i>
+
+                            <span id="currentLanguage">
+                                EN
+                            </span>
+
+                            <i class="fa-solid fa-chevron-down"></i>
+
+                        </button>
+
+
+                        <div class="language-menu" id="languageMenu">
+
+                            <button data-language="en" class="language-option active">
+                                English
+                            </button>
+
+                            <button data-language="mr" class="language-option">
+                                मराठी
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Wishlist -->
+
+                    <button class="header-icon-btn" id="wishlistBtn" aria-label="Wishlist">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                        <span class="header-count" id="wishlistCount">
+                            0
+                        </span>
+
+                    </button>
+
+
+                    <!-- Cart -->
+
+                    <button class="header-icon-btn cart-btn" id="cartBtn" aria-label="Shopping cart">
+
+                        <i class="fa-solid fa-bag-shopping"></i>
+
+                        <span class="header-count" id="cartCount">
+                            0
+                        </span>
+
+                    </button>
+
+
+                    <!-- User -->
+
+                    <button class="user-menu-btn" id="userMenuBtn">
+
+                        <div class="user-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <span id="headerUserName">
+                            Account
+                        </span>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </button>
+
+
+                    <div class="user-dropdown" id="userDropdown">
+
+                        <button id="profileBtn">
+
+                            <i class="fa-regular fa-user"></i>
+
+                            <span data-en="My Profile" data-mr="माझे प्रोफाइल">
+                                My Profile
+                            </span>
+
+                        </button>
+
+
+                        <button id="ordersBtn">
+
+                            <i class="fa-solid fa-box"></i>
+
+                            <span data-en="My Orders" data-mr="माझ्या ऑर्डर्स">
+                                My Orders
+                            </span>
+
+                        </button>
+
+
+                        <button id="savedItemsBtn">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                            <span data-en="Saved Items" data-mr="जतन केलेल्या वस्तू">
+                                Saved Items
+                            </span>
+
+                        </button>
+
+
+                        <div class="dropdown-divider"></div>
+
+
+                        <button id="logoutBtn" class="logout-option">
+
+                            <i class="fa-solid fa-right-from-bracket"></i>
+
+                            <span data-en="Logout" data-mr="लॉगआउट">
+                                Logout
+                            </span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- =================================================
+             MOBILE NAVIGATION
+             ================================================= -->
+
+        <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+
+
+        <aside class="mobile-nav" id="mobileNav">
+
+            <div class="mobile-nav-header">
+
+                <strong>
+                    KisanFresh
+                </strong>
+
+                <button id="closeMobileNav" aria-label="Close menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </div>
+
+
+            <div class="mobile-nav-links">
+
+                <a href="#home" data-en="Home" data-mr="होम">
+                    Home
+                </a>
+
+                <a href="#shop" data-en="Shop" data-mr="खरेदी">
+                    Shop
+                </a>
+
+                <a href="#categories" data-en="Categories" data-mr="श्रेणी">
+                    Categories
+                </a>
+
+                <a href="#about" data-en="About Us" data-mr="आमच्याबद्दल">
+                    About Us
+                </a>
+
+                <a href="#contact" data-en="Contact" data-mr="संपर्क">
+                    Contact
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =================================================
+             HERO
+             ================================================= -->
+
+        <main>
+
+            <section class="hero-section" id="home">
+
+                <div class="hero-container">
+
+
+                    <div class="hero-content">
+
+                        <div class="hero-badge">
+
+                            <i class="fa-solid fa-wheat-awn"></i>
+
+                            <span data-en="Fresh • Local • Natural" data-mr="ताजे • स्थानिक • नैसर्गिक">
+                                Fresh • Local • Natural
+                            </span>
+
+                        </div>
+
+
+                        <h1>
+
+                            <span data-en="Fresh vegetables," data-mr="ताज्या भाज्या,">
+                                Fresh vegetables,
+                            </span>
+
+                            <br>
+
+                            <span class="hero-highlight">
+
+                                <span data-en="straight from farms." data-mr="थेट शेतातून.">
+                                    straight from farms.
+                                </span>
+
+                            </span>
+
+                        </h1>
+
+
+                        <p class="hero-description"
+                            data-en="We bring carefully selected vegetables from trusted local farmers directly to your kitchen. Freshness you can see, quality you can trust."
+                            data-mr="आम्ही विश्वासू स्थानिक शेतकऱ्यांकडून निवडलेल्या ताज्या भाज्या थेट तुमच्या स्वयंपाकघरात पोहोचवतो. दिसणारा ताजेपणा, विश्वास ठेवता येईल अशी गुणवत्ता.">
+                            We bring carefully selected vegetables from trusted local farmers directly to your kitchen.
+                            Freshness you can see, quality you can trust.
+                        </p>
+
+
+                        <div class="hero-buttons">
+
+                            <a href="#shop" class="primary-btn">
+
+                                <i class="fa-solid fa-basket-shopping"></i>
+
+                                <span data-en="Shop Fresh Vegetables" data-mr="ताज्या भाज्या खरेदी करा">
+                                    Shop Fresh Vegetables
+                                </span>
+
+                            </a>
+
+
+                            <a href="#about" class="secondary-btn">
+
+                                <span data-en="How it works" data-mr="हे कसे काम करते?">
+                                    How it works
+                                </span>
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </a>
+
+                        </div>
+
+
+                        <div class="hero-trust">
+
+                            <div class="trust-avatars">
+
+                                <span>👨‍🌾</span>
+                                <span>👩‍🌾</span>
+                                <span>👨‍🌾</span>
+
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    500+ Farmers
+                                </strong>
+
+                                <small data-en="Growing fresh for you" data-mr="तुमच्यासाठी ताजे पीक घेणारे">
+                                    Growing fresh for you
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Hero Visual -->
+
+                    <div class="hero-visual">
+
+                        <div class="hero-image-card">
+
+                            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85"
+                                alt="Fresh Indian vegetables">
+
+                        </div>
+
+
+                        <div class="floating-card freshness-card">
+
+                            <div class="floating-icon green-icon">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+
+                            <div>
+
+                                <strong data-en="100% Fresh" data-mr="१००% ताजे">
+                                    100% Fresh
+                                </strong>
+
+                                <span data-en="Picked daily" data-mr="दररोज निवडलेले">
+                                    Picked daily
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="floating-card farmer-card">
+
+                            <div class="farmer-avatar">
+                                👨‍🌾
+                            </div>
+
+                            <div>
+
+                                <strong data-en="Direct from farmers" data-mr="थेट शेतकऱ्यांकडून">
+                                    Direct from farmers
+                                </strong>
+
+                                <span data-en="Supporting local farming" data-mr="स्थानिक शेतीला पाठिंबा">
+                                    Supporting local farming
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 FEATURES
+                 ================================================= -->
+
+            <section class="feature-strip">
+
+                <div class="feature-container">
+
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+
+                        <div>
+
+                            <strong data-en="Farm Fresh" data-mr="शेतातील ताजे">
+                                Farm Fresh
+                            </strong>
+
+                            <span data-en="Picked every morning" data-mr="दररोज सकाळी निवडलेले">
+                                Picked every morning
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-truck"></i>
+                        </div>
+
+                        <div>
+
+                            <strong data-en="Fast Delivery" data-mr="जलद डिलिव्हरी">
+                                Fast Delivery
+                            </strong>
+
+                            <span data-en="Same day in selected areas" data-mr="निवडक भागात त्याच दिवशी">
+                                Same day in selected areas
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                        </div>
+
+                        <div>
+
+                            <strong data-en="Farmer Friendly" data-mr="शेतकरी हितैषी">
+                                Farmer Friendly
+                            </strong>
+
+                            <span data-en="Better prices for farmers" data-mr="शेतकऱ्यांना योग्य दर">
+                                Better prices for farmers
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </div>
+
+                        <div>
+
+                            <strong data-en="Quality Checked" data-mr="गुणवत्ता तपासलेली">
+                                Quality Checked
+                            </strong>
+
+                            <span data-en="Every order inspected" data-mr="प्रत्येक ऑर्डर तपासली जाते">
+                                Every order inspected
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 CATEGORIES
+                 ================================================= -->
+
+            <section class="categories-section section-padding" id="categories">
+
+                <div class="section-container">
+
+                    <div class="section-heading">
+
+                        <div>
+
+                            <span class="section-label" data-en="SHOP BY CATEGORY" data-mr="श्रेणीनुसार खरेदी करा">
+                                SHOP BY CATEGORY
+                            </span>
+
+                            <h2 data-en="What are you cooking today?" data-mr="आज काय बनवणार?">
+                                What are you cooking today?
+                            </h2>
+
+                        </div>
+
+
+                        <a href="#shop" class="view-all-link">
+
+                            <span data-en="View all" data-mr="सर्व पहा">
+                                View all
+                            </span>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="category-grid">
+
+
+                        <button class="category-card" data-category="leafy">
+
+                            <div class="category-image">
+
+                                <img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=500&q=80"
+                                    alt="Leafy vegetables">
+
+                            </div>
+
+                            <div class="category-content">
+
+                                <h3 data-en="Leafy Greens" data-mr="पालेभाज्या">
+                                    Leafy Greens
+                                </h3>
+
+                                <span data-en="Spinach, Methi & more" data-mr="पालक, मेथी आणि बरेच काही">
+                                    Spinach, Methi & more
+                                </span>
+
+                            </div>
+
+                        </button>
+
+
+                        <button class="category-card" data-category="root">
+
+                            <div class="category-image">
+
+                                <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=500&q=80"
+                                    alt="Root vegetables">
+
+                            </div>
+
+                            <div class="category-content">
+
+                                <h3 data-en="Root Vegetables" data-mr="कंदमुळे">
+                                    Root Vegetables
+                                </h3>
+
+                                <span data-en="Potato, Carrot & more" data-mr="बटाटा, गाजर आणि बरेच काही">
+                                    Potato, Carrot & more
+                                </span>
+
+                            </div>
+
+                        </button>
+
+
+                        <button class="category-card" data-category="daily">
+
+                            <div class="category-image">
+
+                                <img src="https://images.unsplash.com/photo-1597362925123-77861d3fbac7?auto=format&fit=crop&w=500&q=80"
+                                    alt="Daily vegetables">
+
+                            </div>
+
+                            <div class="category-content">
+
+                                <h3 data-en="Daily Essentials" data-mr="रोजच्या भाज्या">
+                                    Daily Essentials
+                                </h3>
+
+                                <span data-en="Onion, Tomato & more" data-mr="कांदा, टोमॅटो आणि बरेच काही">
+                                    Onion, Tomato & more
+                                </span>
+
+                            </div>
+
+                        </button>
+
+
+                        <button class="category-card" data-category="organic">
+
+                            <div class="category-image">
+
+                                <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=500&q=80"
+                                    alt="Organic vegetables">
+
+                            </div>
+
+                            <div class="category-content">
+
+                                <h3 data-en="Organic" data-mr="सेंद्रिय">
+                                    Organic
+                                </h3>
+
+                                <span data-en="Naturally grown produce" data-mr="नैसर्गिक पद्धतीने पिकवलेले">
+                                    Naturally grown produce
+                                </span>
+
+                            </div>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 SHOP SECTION
+                 ================================================= -->
+
+            <section class="shop-section section-padding" id="shop">
+
+                <div class="section-container">
+
+
+                    <div class="section-heading shop-heading">
+
+                        <div>
+
+                            <span class="section-label" data-en="TODAY'S FRESH PICKS" data-mr="आजच्या ताज्या भाज्या">
+                                TODAY'S FRESH PICKS
+                            </span>
+
+                            <h2 data-en="Fresh from the mandi" data-mr="आजच्या बाजारातून थेट">
+                                Fresh from the mandi
+                            </h2>
+
+                        </div>
+
+
+                        <div class="shop-search">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                            <input type="search" id="productSearch" placeholder="Search vegetables..."
+                                data-placeholder-en="Search vegetables..." data-placeholder-mr="भाज्या शोधा...">
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Filters -->
+
+                    <div class="shop-toolbar">
+
+                        <div class="filter-buttons" id="filterButtons">
+
+                            <button class="filter-btn active" data-filter="all" data-en="All" data-mr="सर्व">
+                                All
+                            </button>
+
+                            <button class="filter-btn" data-filter="leafy" data-en="Leafy" data-mr="पालेभाज्या">
+                                Leafy
+                            </button>
+
+                            <button class="filter-btn" data-filter="root" data-en="Root" data-mr="कंदमुळे">
+                                Root
+                            </button>
+
+                            <button class="filter-btn" data-filter="daily" data-en="Daily Essentials"
+                                data-mr="रोजच्या भाज्या">
+                                Daily Essentials
+                            </button>
+
+                            <button class="filter-btn" data-filter="organic" data-en="Organic" data-mr="सेंद्रिय">
+                                Organic
+                            </button>
+
+                        </div>
+
+
+                        <div class="sort-wrapper">
+
+                            <label for="sortProducts" data-en="Sort:" data-mr="क्रम:">
+                                Sort:
+                            </label>
+
+                            <select id="sortProducts">
+
+                                <option value="featured" data-en="Featured">
+                                    Featured
+                                </option>
+
+                                <option value="price-low" data-en="Price: Low to High">
+                                    Price: Low to High
+                                </option>
+
+                                <option value="price-high" data-en="Price: High to Low">
+                                    Price: High to Low
+                                </option>
+
+                                <option value="rating" data-en="Top Rated">
+                                    Top Rated
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Products are generated by JavaScript -->
+
+                    <div class="products-grid" id="productsGrid">
+                    </div>
+
+
+                    <div class="no-products" id="noProducts">
+
+                        <i class="fa-solid fa-basket-shopping"></i>
+
+                        <h3 data-en="No vegetables found" data-mr="भाज्या सापडल्या नाहीत">
+                            No vegetables found
+                        </h3>
+
+                        <p data-en="Try another search or category." data-mr="दुसरा शोध किंवा श्रेणी वापरून पहा.">
+                            Try another search or category.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 FARMER BANNER
+                 ================================================= -->
+
+            <section class="farmer-banner" id="about">
+
+                <div class="farmer-banner-container">
+
+                    <div class="farmer-banner-image">
+
+                        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1000&q=85"
+                            alt="Indian farmer working in field">
+
+                    </div>
+
+
+                    <div class="farmer-banner-content">
+
+                        <span class="section-label" data-en="OUR FARMERS" data-mr="आमचे शेतकरी">
+                            OUR FARMERS
+                        </span>
+
+
+                        <h2 data-en="Good food starts with good farmers."
+                            data-mr="चांगल्या शेतकऱ्यांपासून चांगल्या अन्नाची सुरुवात होते.">
+                            Good food starts with good farmers.
+                        </h2>
+
+
+                        <p data-en="KisanFresh works with local farmers and helps bring their fresh produce directly to families. By reducing unnecessary middlemen, we aim to create better value for both farmers and customers."
+                            data-mr="KisanFresh स्थानिक शेतकऱ्यांसोबत काम करते आणि त्यांचा ताजा माल थेट कुटुंबांपर्यंत पोहोचवते. अनावश्यक मध्यस्थ कमी करून शेतकरी आणि ग्राहक दोघांसाठीही चांगले मूल्य निर्माण करण्याचा आमचा प्रयत्न आहे.">
+                            KisanFresh works with local farmers and helps bring their fresh produce directly to
+                            families. By reducing unnecessary middlemen, we aim to create better value for both farmers
+                            and customers.
+                        </p>
+
+
+                        <div class="farmer-stats">
+
+                            <div>
+
+                                <strong>
+                                    500+
+                                </strong>
+
+                                <span data-en="Farmers" data-mr="शेतकरी">
+                                    Farmers
+                                </span>
+
+                            </div>
+
+
+                            <div>
+
+                                <strong>
+                                    20+
+                                </strong>
+
+                                <span data-en="Local Villages" data-mr="स्थानिक गावे">
+                                    Local Villages
+                                </span>
+
+                            </div>
+
+
+                            <div>
+
+                                <strong>
+                                    100%
+                                </strong>
+
+                                <span data-en="Freshness" data-mr="ताजेपणा">
+                                    Freshness
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 WHY KISANFRESH
+                 ================================================= -->
+
+            <section class="why-section section-padding">
+
+                <div class="section-container">
+
+                    <div class="center-heading">
+
+                        <span class="section-label" data-en="WHY KISANFRESH?" data-mr="KISANFRESH का?">
+                            WHY KISANFRESH?
+                        </span>
+
+                        <h2 data-en="More than just vegetables." data-mr="फक्त भाज्या नाहीत, त्यापेक्षा अधिक.">
+                            More than just vegetables.
+                        </h2>
+
+                        <p data-en="A simple promise: better produce, fairer prices and a fresher experience."
+                            data-mr="एक साधे वचन: चांगला माल, योग्य दर आणि अधिक ताजेपणाचा अनुभव.">
+                            A simple promise: better produce, fairer prices and a fresher experience.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-grid">
+
+
+                        <article class="why-card">
+
+                            <div class="why-icon">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+
+                            <h3 data-en="Fresh Every Day" data-mr="दररोज ताजे">
+                                Fresh Every Day
+                            </h3>
+
+                            <p data-en="Our vegetables are sourced frequently so they spend less time sitting in storage."
+                                data-mr="आमच्या भाज्या नियमितपणे शेतातून आणल्या जातात, त्यामुळे त्या साठवणुकीत कमी वेळ राहतात.">
+                                Our vegetables are sourced frequently so they spend less time sitting in storage.
+                            </p>
+
+                        </article>
+
+
+                        <article class="why-card">
+
+                            <div class="why-icon">
+                                <i class="fa-solid fa-hand-holding-dollar"></i>
+                            </div>
+
+                            <h3 data-en="Fair Prices" data-mr="योग्य दर">
+                                Fair Prices
+                            </h3>
+
+                            <p data-en="We work towards transparent pricing while creating better value for farmers."
+                                data-mr="शेतकऱ्यांना चांगला मोबदला मिळावा यासाठी पारदर्शक किंमत ठेवण्याचा आमचा प्रयत्न असतो.">
+                                We work towards transparent pricing while creating better value for farmers.
+                            </p>
+
+                        </article>
+
+
+                        <article class="why-card">
+
+                            <div class="why-icon">
+                                <i class="fa-solid fa-box-open"></i>
+                            </div>
+
+                            <h3 data-en="Carefully Packed" data-mr="काळजीपूर्वक पॅकिंग">
+                                Carefully Packed
+                            </h3>
+
+                            <p data-en="Every order is checked and packed carefully before it starts its journey to you."
+                                data-mr="तुमच्यापर्यंत पोहोचण्यापूर्वी प्रत्येक ऑर्डर तपासून काळजीपूर्वक पॅक केली जाते.">
+                                Every order is checked and packed carefully before it starts its journey to you.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 NEWSLETTER
+                 ================================================= -->
+
+            <section class="newsletter-section">
+
+                <div class="newsletter-container">
+
+                    <div>
+
+                        <span class="newsletter-label" data-en="STAY FRESH" data-mr="ताजेपणासोबत रहा">
+                            STAY FRESH
+                        </span>
+
+                        <h2 data-en="Get fresh offers in your inbox." data-mr="ताज्या ऑफर्स थेट तुमच्या इनबॉक्समध्ये.">
+                            Get fresh offers in your inbox.
+                        </h2>
+
+                        <p data-en="Weekly vegetable deals, seasonal picks and useful kitchen tips."
+                            data-mr="साप्ताहिक भाजी ऑफर्स, हंगामी भाज्या आणि उपयोगी स्वयंपाक टिप्स.">
+                            Weekly vegetable deals, seasonal picks and useful kitchen tips.
+                        </p>
+
+                    </div>
+
+
+                    <form class="newsletter-form" id="newsletterForm">
+
+                        <input type="email" id="newsletterEmail" placeholder="Your email address"
+                            data-placeholder-en="Your email address" data-placeholder-mr="तुमचा ईमेल पत्ता" required>
+
+                        <button type="submit" class="primary-btn">
+
+                            <span data-en="Subscribe" data-mr="सबस्क्राईब">
+                                Subscribe
+                            </span>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- =================================================
+             FOOTER
+             ================================================= -->
+
+        <footer class="main-footer" id="contact">
+
+            <div class="footer-container">
+
+
+                <div class="footer-brand">
+
+                    <a href="#home" class="brand footer-logo">
+
+                        <div class="brand-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+
+                        <div class="brand-text">
+
+                            <strong>
+                                KisanFresh
+                            </strong>
+
+                            <small>
+                                Farm to Home
+                            </small>
+
+                        </div>
+
+                    </a>
+
+
+                    <p data-en="Fresh vegetables from local farms, delivered with care to your home."
+                        data-mr="स्थानिक शेतांमधील ताज्या भाज्या काळजीपूर्वक तुमच्या घरापर्यंत.">
+                        Fresh vegetables from local farms, delivered with care to your home.
+                    </p>
+
+
+                    <div class="social-links">
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4 data-en="Quick Links" data-mr="जलद लिंक">
+                        Quick Links
+                    </h4>
+
+                    <a href="#home" data-en="Home" data-mr="होम">
+                        Home
+                    </a>
+
+                    <a href="#shop" data-en="Shop Vegetables" data-mr="भाज्या खरेदी करा">
+                        Shop Vegetables
+                    </a>
+
+                    <a href="#categories" data-en="Categories" data-mr="श्रेणी">
+                        Categories
+                    </a>
+
+                    <a href="#about" data-en="About KisanFresh" data-mr="KisanFresh बद्दल">
+                        About KisanFresh
+                    </a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4 data-en="Customer" data-mr="ग्राहक">
+                        Customer
+                    </h4>
+
+                    <button id="footerOrdersBtn" data-en="My Orders" data-mr="माझ्या ऑर्डर्स">
+                        My Orders
+                    </button>
+
+                    <button id="footerWishlistBtn" data-en="Wishlist" data-mr="विशलिस्ट">
+                        Wishlist
+                    </button>
+
+                    <button id="footerProfileBtn" data-en="My Account" data-mr="माझे खाते">
+                        My Account
+                    </button>
+
+                    <button id="footerLogoutBtn" data-en="Logout" data-mr="लॉगआउट">
+                        Logout
+                    </button>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4 data-en="Contact" data-mr="संपर्क">
+                        Contact
+                    </h4>
+
+                    <a href="tel:+919876543210">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        +91 98765 43210
+
+                    </a>
+
+                    <a href="mailto:hello@kisanfresh.in">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        hello@kisanfresh.in
+
+                    </a>
+
+                    <span>
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Maharashtra, India
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <div>
+
+                    © 2026 KisanFresh.
+                    <span data-en="Made for fresh Indian kitchens." data-mr="भारतीय स्वयंपाकघरातील ताजेपणासाठी.">
+                        Made for fresh Indian kitchens.
+                    </span>
+
+                </div>
+
+
+                <div class="footer-bottom-links">
+
+                    <a href="#">
+                        Privacy
+                    </a>
+
+                    <a href="#">
+                        Terms
+                    </a>
+
+                </div>
+
+            </div>
+
+        </footer>
+
+
+    </div>
+
+
+    <!-- =====================================================
+         CART DRAWER
+         ===================================================== -->
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+
+    <aside class="cart-drawer" id="cartDrawer">
+
+        <div class="drawer-header">
+
+            <div>
+
+                <span class="drawer-label" data-en="YOUR BASKET" data-mr="तुमची टोपली">
+                    YOUR BASKET
+                </span>
+
+                <h2 data-en="Shopping Cart" data-mr="शॉपिंग कार्ट">
+                    Shopping Cart
+                </h2>
+
+            </div>
+
+
+            <button class="drawer-close" id="closeCartBtn" aria-label="Close cart">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <div class="cart-items" id="cartItems">
+            <!-- Generated by JavaScript -->
+        </div>
+
+
+        <div class="cart-empty" id="cartEmpty">
+
+            <div class="empty-icon">
+                <i class="fa-solid fa-basket-shopping"></i>
+            </div>
+
+            <h3 data-en="Your basket is empty" data-mr="तुमची टोपली रिकामी आहे">
+                Your basket is empty
+            </h3>
+
+            <p data-en="Add some fresh vegetables to get started."
+                data-mr="सुरुवात करण्यासाठी काही ताज्या भाज्या जोडा.">
+                Add some fresh vegetables to get started.
+            </p>
+
+            <button class="primary-btn" id="continueShoppingBtn">
+
+                <span data-en="Continue Shopping" data-mr="खरेदी सुरू ठेवा">
+                    Continue Shopping
+                </span>
+
+            </button>
+
+        </div>
+
+
+        <div class="cart-summary" id="cartSummary">
+
+            <div class="summary-row">
+
+                <span data-en="Subtotal" data-mr="उपएकूण">
+                    Subtotal
+                </span>
+
+                <strong id="cartSubtotal">
+                    ₹0
+                </strong>
+
+            </div>
+
+
+            <div class="summary-row">
+
+                <span data-en="Delivery" data-mr="डिलिव्हरी">
+                    Delivery
+                </span>
+
+                <strong id="cartDelivery">
+                    ₹40
+                </strong>
+
+            </div>
+
+
+            <div class="summary-row discount-row">
+
+                <span data-en="Discount" data-mr="सूट">
+                    Discount
+                </span>
+
+                <strong id="cartDiscount">
+                    -₹0
+                </strong>
+
+            </div>
+
+
+            <div class="summary-total">
+
+                <span data-en="Total" data-mr="एकूण">
+                    Total
+                </span>
+
+                <strong id="cartTotal">
+                    ₹0
+                </strong>
+
+            </div>
+
+
+            <button class="primary-btn checkout-btn" id="checkoutBtn">
+
+                <span data-en="Proceed to Checkout" data-mr="चेकआउट करा">
+                    Proceed to Checkout
+                </span>
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         WISHLIST DRAWER
+         ===================================================== -->
+
+    <aside class="wishlist-drawer" id="wishlistDrawer">
+
+        <div class="drawer-header">
+
+            <div>
+
+                <span class="drawer-label" data-en="YOUR SAVED ITEMS" data-mr="तुमच्या जतन केलेल्या वस्तू">
+                    YOUR SAVED ITEMS
+                </span>
+
+                <h2 data-en="Wishlist" data-mr="विशलिस्ट">
+                    Wishlist
+                </h2>
+
+            </div>
+
+
+            <button class="drawer-close" id="closeWishlistBtn">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <div class="wishlist-items" id="wishlistItems">
+            <!-- Generated by JavaScript -->
+        </div>
+
+
+        <div class="wishlist-empty" id="wishlistEmpty">
+
+            <div class="empty-icon">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <h3 data-en="Your wishlist is empty" data-mr="तुमची विशलिस्ट रिकामी आहे">
+                Your wishlist is empty
+            </h3>
+
+            <p data-en="Save vegetables you want to buy later." data-mr="नंतर खरेदी करायच्या भाज्या येथे जतन करा.">
+                Save vegetables you want to buy later.
+            </p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         CHECKOUT MODAL
+         ===================================================== -->
+
+    <div class="modal-overlay" id="checkoutModal">
+
+        <div class="checkout-modal">
+
+            <div class="modal-header">
+
+                <div>
+
+                    <span class="drawer-label" data-en="ORDER" data-mr="ऑर्डर">
+                        ORDER
+                    </span>
+
+                    <h2 data-en="Complete Your Order" data-mr="तुमची ऑर्डर पूर्ण करा">
+                        Complete Your Order
+                    </h2>
+
+                </div>
+
+
+                <button class="modal-close" id="closeCheckoutBtn">
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+
+            <form id="checkoutForm">
+
+
+                <!-- Delivery -->
+
+                <div class="checkout-section">
+
+                    <div class="checkout-section-title">
+
+                        <span class="step-number">
+                            1
+                        </span>
+
+                        <div>
+
+                            <h3 data-en="Delivery Details" data-mr="डिलिव्हरी तपशील">
+                                Delivery Details
+                            </h3>
+
+                            <p data-en="Where should we deliver your vegetables?"
+                                data-mr="तुमच्या भाज्या कुठे पोहोचवायच्या?">
+                                Where should we deliver your vegetables?
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="checkout-grid">
+
+                        <div class="form-group">
+
+                            <label for="checkoutName" data-en="Full Name" data-mr="पूर्ण नाव">
+                                Full Name
+                            </label>
+
+                            <input type="text" id="checkoutName" placeholder="Your full name" required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="checkoutPhone" data-en="Mobile Number" data-mr="मोबाईल नंबर">
+                                Mobile Number
+                            </label>
+
+                            <input type="tel" id="checkoutPhone" placeholder="+91 XXXXX XXXXX" required>
+
+                        </div>
+
+
+                        <div class="form-group full-width">
+
+                            <label for="checkoutAddress" data-en="Delivery Address" data-mr="डिलिव्हरी पत्ता">
+                                Delivery Address
+                            </label>
+
+                            <textarea id="checkoutAddress" rows="3" placeholder="Flat / House No., Street, Area"
+                                required></textarea>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="checkoutCity" data-en="City" data-mr="शहर">
+                                City
+                            </label>
+
+                            <input type="text" id="checkoutCity" placeholder="Pune" required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="checkoutPincode" data-en="Pincode" data-mr="पिनकोड">
+                                Pincode
+                            </label>
+
+                            <input type="text" id="checkoutPincode" placeholder="411001" maxlength="6" required>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Payment -->
+
+                <div class="checkout-section">
+
+                    <div class="checkout-section-title">
+
+                        <span class="step-number">
+                            2
+                        </span>
+
+                        <div>
+
+                            <h3 data-en="Payment Method" data-mr="पेमेंट पद्धत">
+                                Payment Method
+                            </h3>
+
+                            <p data-en="Choose how you want to pay." data-mr="तुम्हाला कसे पेमेंट करायचे ते निवडा.">
+                                Choose how you want to pay.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="payment-options">
+
+
+                        <label class="payment-option active">
+
+                            <input type="radio" name="paymentMethod" value="upi" checked>
+
+                            <div class="payment-icon">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    UPI
+                                </strong>
+
+                                <span>
+                                    Google Pay / PhonePe / Paytm
+                                </span>
+
+                            </div>
+
+                        </label>
+
+
+                        <label class="payment-option">
+
+                            <input type="radio" name="paymentMethod" value="cod">
+
+                            <div class="payment-icon">
+                                <i class="fa-solid fa-money-bill-wave"></i>
+                            </div>
+
+                            <div>
+
+                                <strong data-en="Cash on Delivery" data-mr="कॅश ऑन डिलिव्हरी">
+                                    Cash on Delivery
+                                </strong>
+
+                                <span data-en="Pay when your order arrives" data-mr="ऑर्डर मिळाल्यावर पेमेंट करा">
+                                    Pay when your order arrives
+                                </span>
+
+                            </div>
+
+                        </label>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- Order Summary -->
+
+                <div class="checkout-section">
+
+                    <div class="checkout-section-title">
+
+                        <span class="step-number">
+                            3
+                        </span>
+
+                        <div>
+
+                            <h3 data-en="Order Summary" data-mr="ऑर्डर सारांश">
+                                Order Summary
+                            </h3>
+
+                            <p data-en="Review your fresh vegetable order."
+                                data-mr="तुमच्या ताज्या भाजीच्या ऑर्डरचा आढावा घ्या.">
+                                Review your fresh vegetable order.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="checkout-items" id="checkoutItems">
+                        <!-- Generated by JavaScript -->
+                    </div>
+
+
+                    <div class="checkout-total-box">
+
+                        <div>
+
+                            <span data-en="Amount to Pay" data-mr="देय रक्कम">
+                                Amount to Pay
+                            </span>
+
+                            <strong id="checkoutTotal">
+                                ₹0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <button type="submit" class="primary-btn place-order-btn" id="placeOrderBtn">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <span data-en="Place Order" data-mr="ऑर्डर करा">
+                        Place Order
+                    </span>
+
+                </button>
+
+
+                <p class="secure-checkout">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <span data-en="Your information is securely handled."
+                        data-mr="तुमची माहिती सुरक्षितपणे हाताळली जाते.">
+                        Your information is securely handled.
+                    </span>
+
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         PROFILE / ACCOUNT MODAL
+         ===================================================== -->
+
+    <div class="modal-overlay" id="profileModal">
+
+        <div class="profile-modal">
+
+            <div class="modal-header">
+
+                <div>
+
+                    <span class="drawer-label">
+                        ACCOUNT
+                    </span>
+
+                    <h2 data-en="My Profile" data-mr="माझे प्रोफाइल">
+                        My Profile
+                    </h2>
+
+                </div>
+
+
+                <button class="modal-close" id="closeProfileBtn">
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+
+            <div class="profile-content">
+
+                <div class="profile-avatar-large">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+
+                <h3 id="profileName">
+                    KisanFresh Customer
+                </h3>
+
+                <p id="profileEmail">
+                    farmer@kisanfresh.in
+                </p>
+
+
+                <div class="profile-stats">
+
+                    <div>
+
+                        <strong id="profileOrderCount">
+                            0
+                        </strong>
+
+                        <span data-en="Orders" data-mr="ऑर्डर्स">
+                            Orders
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong id="profileWishlistCount">
+                            0
+                        </strong>
+
+                        <span data-en="Saved" data-mr="जतन">
+                            Saved
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <button class="secondary-btn full-btn" id="profileLogoutBtn">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span data-en="Logout" data-mr="लॉगआउट">
+                        Logout
+                    </span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         ORDERS MODAL
+         ===================================================== -->
+
+    <div class="modal-overlay" id="ordersModal">
+
+        <div class="orders-modal">
+
+            <div class="modal-header">
+
+                <div>
+
+                    <span class="drawer-label">
+                        ORDERS
+                    </span>
+
+                    <h2 data-en="My Orders" data-mr="माझ्या ऑर्डर्स">
+                        My Orders
+                    </h2>
+
+                </div>
+
+
+                <button class="modal-close" id="closeOrdersBtn">
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+
+            <div class="orders-list" id="ordersList">
+                <!-- Generated by JavaScript -->
+            </div>
+
+
+            <div class="orders-empty" id="ordersEmpty">
+
+                <div class="empty-icon">
+                    <i class="fa-solid fa-box-open"></i>
+                </div>
+
+                <h3 data-en="No orders yet" data-mr="अजून कोणतीही ऑर्डर नाही">
+                    No orders yet
+                </h3>
+
+                <p data-en="Your completed orders will appear here."
+                    data-mr="तुमच्या पूर्ण झालेल्या ऑर्डर्स येथे दिसतील.">
+                    Your completed orders will appear here.
+                </p>
+
+                <button class="primary-btn" id="shopFromOrdersBtn">
+
+                    <span data-en="Start Shopping" data-mr="खरेदी सुरू करा">
+                        Start Shopping
+                    </span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         TOAST NOTIFICATIONS
+         ===================================================== -->
+
+    <div class="toast-container" id="toastContainer"></div>
+
+
+    <!-- =====================================================
+         SCROLL TO TOP
+         ===================================================== -->
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+         ===================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
